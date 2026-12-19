@@ -23,7 +23,7 @@ For a quick check, use `--schedules 3`. Each replica opens a real SQLite file in
 | N0 is isolated before replication | Only N0 has the west claim. A read sent to N0 cannot finish. | The majority elects N1. East wins. The west retry sees the changed value. |
 | N0 stops after replicating to a majority, before seeing the replies | N1 has the west claim. Its term barrier commits that prefix. | West wins. The east comparison fails. |
 
-Open **End state** to inspect the client order. Use **Next fault** to jump between network splits, stops and recovery events. A request entering the leader log is still pending until committed.
+The replay plots one lane per node, with dropped messages in orange. Select an event, scrub the timeline or play it at 1×, 2× or 6×. Open **End state** to inspect the client order. Use **Next fault** to jump between network splits, stops and recovery events. A request entering the leader log is still pending until committed.
 
 ## Design
 
