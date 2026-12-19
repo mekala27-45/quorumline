@@ -1,0 +1,9 @@
+{
+  "schedules": 128,
+  "events": 27239,
+  "dropped": 4842,
+  "requests": 757,
+  "converged": 128,
+  "linearizable": 128,
+  "max_events": 434
+}
